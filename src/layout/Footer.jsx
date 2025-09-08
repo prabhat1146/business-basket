@@ -112,7 +112,7 @@ const Footer = () => {
                   href="tel:+917503677953"
                   className="text-white hover:text-blue-400 whitespace-nowrap"
                 >
-                  +91 7080 206 885
+                  +917503677953
                 </a>
               </p>
             </div>

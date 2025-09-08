@@ -178,7 +178,7 @@ const Contact = (props) => {
               <div className="contact-item">
                 <p className="text-gray-600">
                   <span className="font-semibold">Phone:</span>{" "}
-                  {props.data ? props.data.phone : "+917080206885"}
+                  {props.data ? props.data.phone : "+917503677953"}
                 </p>
               </div>
               <div className="contact-item">
