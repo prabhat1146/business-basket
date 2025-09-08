@@ -109,7 +109,7 @@ const Footer = () => {
               <p className="text-white">
                 Phone:{" "}
                 <a
-                  href="tel:+917080206885"
+                  href="tel:+917503677953"
                   className="text-white hover:text-blue-400 whitespace-nowrap"
                 >
                   +91 7080 206 885
