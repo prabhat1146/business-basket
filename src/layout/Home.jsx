@@ -17,6 +17,7 @@ import OurVision from "../pages/home/OurVision";
 import Contact from "../pages/ContactUs";
 import ConstructionServices from "../pages/home/Constructions/ConstructionServices";
 import ConstructionWorkflow from "../pages/home/Constructions/ConstructionWorkflow";
+import OurTeam from "../pages/home/OurTeam";
 
 export default function Home() {
   return (
@@ -34,6 +35,7 @@ export default function Home() {
         <DevelopmentWorkflow/>
         <ConstructionServices/>
         <ConstructionWorkflow/>
+        <OurTeam/>
         <SuccessStory/>
         <WhyBusinessBasket/>
         <OurVision/>
